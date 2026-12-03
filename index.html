@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelCraft Web | Premium websites for local businesses</title>
+<meta name="description" content="PixelCraft Web designs fast, mobile-first, premium websites for local businesses across India. New websites and redesigns.">
+<meta name="author" content="PixelCraft Web">
+<meta property="og:title" content="PixelCraft Web">
+<meta property="og:description" content="Premium, mobile-first websites for local businesses. New websites and redesigns.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111'/%3E%3Crect x='8' y='8' width='7' height='7' fill='%23C8F169'/%3E%3Crect x='17' y='8' width='7' height='7' fill='%23fff'/%3E%3Crect x='8' y='17' width='7' height='7' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E0E10;--paper:#F4F2EE;--muted:#6B6A66;--line:rgba(14,14,16,.12);--lime:#C8F169}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter Tight',system-ui,sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);background:rgba(244,242,238,.8);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.logo svg{width:28px;height:28px}
+.pill{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:.92rem;padding:.7em 1.2em;border-radius:999px;background:var(--ink);color:#fff;transition:transform .25s}
+.pill:hover{transform:translateY(-2px)}
+.pill.light{background:var(--lime);color:var(--ink)}
+header{padding:clamp(64px,12vw,140px) 0 clamp(48px,8vw,96px)}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(2.6rem,8.4vw,6.4rem);line-height:.98;letter-spacing:-.045em;font-weight:600;margin:18px 0 26px;max-width:12ch}
+h1 em,h2 em{font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;letter-spacing:-.01em}
+.lead{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--muted);max-width:44ch;margin-bottom:34px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ghost{text-decoration:none;font-weight:600;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+section{padding:clamp(56px,9vw,110px) 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(2rem,5vw,3.6rem);line-height:1.02;letter-spacing:-.035em;font-weight:600;margin:12px 0 40px}
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr;gap:22px}}
+.card{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(340px,46vw,460px);border-radius:26px;padding:28px;text-decoration:none;overflow:hidden;color:var(--fg);background:var(--bg);isolation:isolate;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover{transform:translateY(-6px)}
+.card::before{content:"";position:absolute;inset:-30%;z-index:-1;background:radial-gradient(circle at 75% 25%,var(--glow),transparent 55%);transition:transform .8s}
+.card:hover::before{transform:scale(1.15) translate(-4%,4%)}
+.card .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.tag{font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:.45em .9em;border-radius:999px;border:1px solid currentColor;opacity:.8}
+.mark{width:56px;height:56px}
+.card h3{font-size:clamp(1.9rem,4.4vw,2.8rem);line-height:1;letter-spacing:-.03em;font-weight:600}
+.card h3 em{font-family:'Instrument Serif',serif;font-weight:400}
+.card p{opacity:.75;margin-top:10px;max-width:34ch}
+.card .go{margin-top:22px;display:inline-flex;align-items:center;gap:10px;font-weight:600}
+.card .go i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--fg);color:var(--bg);font-style:normal;transition:transform .35s}
+.card:hover .go i{transform:rotate(-45deg)}
+.feat{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+@media(min-width:760px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat div{background:var(--paper);padding:28px}
+.feat b{display:block;font-size:1.15rem;letter-spacing:-.01em;margin-bottom:6px}
+.feat span{color:var(--muted)}
+.cta{background:var(--ink);color:#fff;border-radius:30px;padding:clamp(36px,7vw,80px);margin:clamp(56px,9vw,110px) 0}
+.cta h2{margin-bottom:18px}
+.cta p{color:rgba(255,255,255,.65);max-width:46ch;margin-bottom:30px}
+footer{padding:0 0 40px;color:var(--muted);font-size:.88rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#111"/><rect x="8" y="8" width="7" height="7" fill="#C8F169"/><rect x="17" y="8" width="7" height="7" fill="#fff"/><rect x="8" y="17" width="7" height="7" fill="#fff"/></svg>PixelCraft Web</a>
+  <a class="pill" href="https://instagram.com/pixelcraft__web" target="_blank" rel="noopener">DM “SITE”</a>
+</div></nav>
+
+<main id="top">
+<header class="wrap">
+  <span class="eyebrow reveal">Web design studio &middot; India</span>
+  <h1 class="reveal">Websites that make local brands look <em>premium.</em></h1>
+  <p class="lead reveal">Fast, mobile-first websites for bakeries, gyms, clinics, cafés and shops. New websites and redesigns, with WhatsApp orders and Google Maps built in.</p>
+  <div class="row reveal">
+    <a class="pill" href="#work">See the concepts ↓</a>
+    <a class="ghost" href="https://instagram.com/pixelcraft__web" target="_blank" rel="noopener">@pixelcraft__web</a>
+  </div>
+</header>
+
+<section id="work"><div class="wrap">
+  <span class="eyebrow">Concept work</span>
+  <h2>Four businesses, <em>four</em> worlds.</h2>
+  <div class="grid">
+    <a class="card reveal" href="/crumb-co-bakery/" style="--bg:#FFF3EC;--fg:#4A1730;--glow:#F5C6D0">
+      <div class="top"><span class="tag">Home bakery</span><svg class="mark" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#4A1730"/><path d="M8 19c2-7 14-7 16 0-3-2-5-2-8 0-3-2-5-2-8 0z" fill="#E9A7B5"/><circle cx="12" cy="13" r="1.3" fill="#FFF8F1"/><circle cx="18" cy="11.5" r="1.3" fill="#FFF8F1"/><circle cx="21" cy="15" r="1.1" fill="#FFF8F1"/></svg></div>
+      <div><h3>Crumb <em>&amp; Co.</em></h3><p>A 3D cake box that opens as you scroll, live name-on-cake preview and WhatsApp ordering.</p><span class="go"><i>→</i>View site</span></div>
+    </a>
+    <a class="card reveal" href="/golden-crust-bakehouse/" style="--bg:#2A1D17;--fg:#F5EFE6;--glow:#8A5A2B">
+      <div class="top"><span class="tag">Bakery café</span><svg class="mark" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#D9A441"/><path d="M16 6v20M16 11l-4-3M16 11l4-3M16 16l-5-3M16 16l5-3M16 21l-5-3M16 21l5-3" stroke="#2A1D17" stroke-width="2" stroke-linecap="round" fill="none"/></svg></div>
+      <div><h3>Golden <em>Crust</em></h3><p>A layered 3D cake you can slice, a design-your-cake builder and a stacked menu.</p><span class="go"><i>→</i>View site</span></div>
+    </a>
+    <a class="card reveal" href="/pulse-fitness-studio/" style="--bg:#1D2B24;--fg:#EFEDE7;--glow:#4F7A63">
+      <div class="top"><span class="tag">Fitness studio</span><svg class="mark" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#9DBBA8"/><path d="M5 17h6l2-6 4 11 2-5h8" stroke="#1D2B24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+      <div><h3>Pulse <em>Fitness</em></h3><p>Particles that re-form as you scroll, a class-finder quiz and one-tap trial booking.</p><span class="go"><i>→</i>View site</span></div>
+    </a>
+    <a class="card reveal" href="/fitgear-store/" style="--bg:#0B0B0C;--fg:#F2F0EA;--glow:#6B5A24">
+      <div class="top"><span class="tag">Gym</span><svg class="mark" viewBox="0 0 32 32"><rect x="1" y="1" width="30" height="30" rx="8" fill="#D9B45A"/><path d="M6 16h20M9 11v10M12 9v14M20 9v14M23 11v10" stroke="#0B0B0C" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+      <div><h3>Fit<em>Gear</em></h3><p>A tunnel of weight plates, a 3D building tour floor by floor and flip-card memberships.</p><span class="go"><i>→</i>View site</span></div>
+    </a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="eyebrow">What you get</span>
+  <h2>Built to turn visitors into <em>customers.</em></h2>
+  <div class="feat">
+    <div class="reveal"><b>Mobile-first</b><span>Designed for the phone your customers already hold.</span></div>
+    <div class="reveal"><b>WhatsApp orders</b><span>One tap from your site to a ready-made order message.</span></div>
+    <div class="reveal"><b>Easy to find</b><span>Google Maps, opening hours and click-to-call in every page.</span></div>
+    <div class="reveal"><b>Premium motion</b><span>Smooth scroll and 3D touches that make you stand out.</span></div>
+    <div class="reveal"><b>Fast loading</b><span>Lightweight pages that open quickly, even on mobile data.</span></div>
+    <div class="reveal"><b>Redesigns</b><span>Already have a site? We'll make it look and work better.</span></div>
+  </div>
+</div></section>
+
+<div class="wrap">
+  <div class="cta reveal">
+    <span class="eyebrow" style="color:rgba(255,255,255,.5)">Let's build yours</span>
+    <h2>Want a site like <em>these?</em></h2>
+    <p>Send “SITE” on Instagram with your business type. We'll reply with ideas and a free mockup.</p>
+    <a class="pill light" href="https://instagram.com/pixelcraft__web" target="_blank" rel="noopener">Message @pixelcraft__web →</a>
+  </div>
+  <footer><span>© PixelCraft Web</span><span>All sites shown are concept designs for fictional businesses.</span></footer>
+</div>
+</main>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+</script>
+</body>
+</html>
